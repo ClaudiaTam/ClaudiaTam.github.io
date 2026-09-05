@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Claudia Tam's data analyst portfolio: CRM analytics, validated SQL pipelines, Python automation, Excel and Power BI dashboards.">
+  <meta name="theme-color" content="#2459dc">
+  <title>Claudia Tam — Data Analyst Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Claudia Tam home"><span class="monogram">ct.</span> Claudia Tam<span class="brand-dot">.</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" hidden>Menu <span aria-hidden="true">☰</span></button>
+      <div class="nav-links" id="nav-links"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#about">About</a><a class="nav-contact" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a></div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero container" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> DATA ANALYST · HONG KONG</p>
+        <h1 id="hero-title">Turning CRM data into <span>clear decisions.</span></h1>
+        <p class="intro">I’m Claudia, a Data Science &amp; AI graduate building practical analytics solutions with SQL, Python, Excel and Power BI.</p>
+        <p class="hero-detail">From reliable data pipelines to the next sales follow-up.</p>
+        <div class="actions"><a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/ClaudiaTam" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <aside class="hero-visual" aria-label="My analytical workflow">
+        <div class="visual-top"><span class="mini-label">FROM DATA TO DECISIONS</span><span class="visual-dots" aria-hidden="true">● ● ●</span></div>
+        <div class="workflow-step"><span class="step-icon" aria-hidden="true">01</span><div><strong>Connect &amp; clean</strong><p>CRM data · APIs · SQL</p></div><span class="step-check" aria-hidden="true">✓</span></div>
+        <div class="workflow-line" aria-hidden="true"></div>
+        <div class="workflow-step"><span class="step-icon" aria-hidden="true">02</span><div><strong>Validate &amp; analyse</strong><p>Quality checks · Trusted KPIs</p></div><span class="step-check" aria-hidden="true">✓</span></div>
+        <div class="workflow-line" aria-hidden="true"></div>
+        <div class="workflow-step final-step"><span class="step-icon" aria-hidden="true">03</span><div><strong>Make the next step clear</strong><p>Dashboards · Human review</p></div><span aria-hidden="true">↗</span></div>
+        <div class="visual-footer"><span class="status-dot"></span> Reliable inputs. Useful outputs.</div>
+      </aside>
+    </section>
+    <div class="tool-strip"><div class="container"><span class="mini-label">MY CORE TOOLKIT</span><span>SQL / MySQL</span><span>Python</span><span>Power BI</span><span>Excel</span><span>HubSpot API</span></div></div>
+    <section class="section container" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading"><div><p class="eyebrow">01 / SELECTED WORK</p><h2 id="projects-title">From business questions<br>to practical answers.</h2></div><p>Two portfolio projects focused on CRM data,<br>revenue operations and decision support.</p></div>
+      <div class="project-grid">
+        <article class="project-card">
+          <a class="project-image" href="assets/hubspot-dashboard.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size HubSpot Power BI dashboard"><div class="image-caption"><span>POWER BI</span><span>01 <span aria-hidden="true">↗</span></span></div><img src="assets/hubspot-dashboard.png" alt="HubSpot Power BI report showing pipeline overview and CRM metrics" loading="lazy" width="1878" height="1052"></a>
+          <div class="project-body"><p class="project-category">CRM ANALYTICS · DATA QUALITY</p><h3>HubSpot CRM Decision Support</h3><p>A scheduled pipeline that turns CRM updates into validated KPIs and prioritised follow-up queues.</p>
+            <div class="metrics"><div><strong>20</strong><span>validation checks</span></div><div><strong>91</strong><span>review recommendations</span></div><div><strong>45</strong><span>Python tests passed</span></div></div>
+            <p class="data-note">Synthetic HubSpot test data. Daily local pipeline; Power BI refresh and decisions remain manual.</p>
+            <div class="tags"><span>HubSpot API</span><span>Python</span><span>MySQL</span><span>Power BI</span></div>
+            <a class="project-link" href="https://github.com/ClaudiaTam/hubspot-crm-decision-support" target="_blank" rel="noopener noreferrer">Explore project &amp; evidence <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image b2b-image" href="assets/b2b-dashboard.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size B2B CRM Excel dashboard"><div class="image-caption"><span>EXCEL</span><span>02 <span aria-hidden="true">↗</span></span></div><img src="assets/b2b-dashboard.png" alt="B2B CRM Excel dashboard with revenue, funnel, response and pipeline analysis" loading="lazy" width="1789" height="1317"></a>
+          <div class="project-body"><p class="project-category">REVENUE OPERATIONS · FUNNEL ANALYSIS</p><h3>B2B CRM Revenue Operations</h3><p>A lead-to-revenue analysis connecting funnel performance, sales response and open-pipeline risk.</p>
+            <div class="metrics"><div><strong>$10.01M</strong><span>source won revenue</span></div><div><strong>63.15%</strong><span>closed win rate</span></div><div><strong>687</strong><span>stale opportunities</span></div></div>
+            <p class="data-note">Fictitious Maven dataset, as of Dec 2017. Follow-up queue combines source records with synthetic history.</p>
+            <div class="tags"><span>MySQL</span><span>Python</span><span>Excel</span><span>KPI validation</span></div>
+            <a class="project-link" href="https://github.com/ClaudiaTam/b2b-crm-revenue-operations" target="_blank" rel="noopener noreferrer">Explore project &amp; evidence <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="experience-section" id="experience" aria-labelledby="experience-title"><div class="section container experience-layout">
+      <div><p class="eyebrow">02 / EXPERIENCE</p><h2 id="experience-title">Understanding people.<br>Improving processes.</h2><p class="section-description">Customer-facing experience and AI project coordination inform how I approach business problems.</p></div>
+      <div class="timeline">
+        <article class="experience-item"><p class="date">NOV 2025 — JUL 2026 <span>Hong Kong</span></p><h3>Product Promoter</h3><p class="employer">Financial &amp; AI Applications · Multiple Staffing Agencies</p><ul><li>Supported financial-app onboarding and account opening, including document and customer-data checks.</li><li>Explained app features and registration; coordinated enquiries, follow-up and case updates.</li></ul></article>
+        <article class="experience-item"><p class="date">JUN 2025 — JUL 2025 <span>Shanghai</span></p><h3>AI Project Coordinator Intern</h3><p class="employer">Jiayin Group Inc.</p><ul><li>Gathered requirements with HR, Marketing and other teams to improve AI workflows.</li><li>Tested Dify chatbot and content-generation workflows through UAT and RAG knowledge-base updates.</li></ul></article>
+      </div>
+    </div></section>
+    <section class="section container" id="skills" aria-labelledby="skills-title"><div class="section-heading"><div><p class="eyebrow">03 / SKILLS</p><h2 id="skills-title">The tools behind the work.</h2></div><p>A practical toolkit across data and business.</p></div>
+      <div class="skills-grid"><article><span class="skill-number">01</span><h3>Data &amp; automation</h3><p>SQL · MySQL · Python<br>ETL pipelines · REST APIs<br>Relational data modelling</p></article><article><span class="skill-number">02</span><h3>Analysis &amp; reporting</h3><p>Power BI · DAX · Excel<br>KPI development · Funnel analysis<br>Data-quality validation</p></article><article><span class="skill-number">03</span><h3>Business &amp; AI workflows</h3><p>Requirements gathering · UAT<br>Stakeholder communication<br>Dify · RAG knowledge bases</p></article></div>
+    </section>
+    <section class="section container about-layout" id="about" aria-labelledby="about-title"><div><p class="eyebrow">04 / ABOUT ME</p><h2 id="about-title">Curious about the data.<br>Focused on the decision.</h2></div><div><p class="about-copy">I’m Claudia Tam (Tam, Oi Laam), a Data Science and Artificial Intelligence graduate from Hong Kong Metropolitan University. I’m interested in how CRM and business data can help teams understand what needs attention—and why.</p><p>My portfolio brings together data cleaning, reliable KPI definitions and clear reporting, alongside experience supporting customers and collaborating on AI workflows.</p><div class="about-facts"><div><span class="mini-label">EDUCATION</span><strong>BSc Data Science &amp; Artificial Intelligence</strong><span>Hong Kong Metropolitan University · 2021–2025</span></div><div><span class="mini-label">LANGUAGES</span><strong>Cantonese · Mandarin · English</strong><span>Native · Native · Proficient</span></div></div></div></section>
+    <section class="container contact-section" id="contact" aria-labelledby="contact-title"><div><p class="eyebrow">LET’S CONNECT</p><h2 id="contact-title">Have a data problem in mind?</h2><p>I’m interested in Data Analyst, CRM Analytics and Business Intelligence opportunities.</p></div><div class="contact-actions"><a class="button primary" href="mailto:oilaamt@gmail.com">Email me <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://www.linkedin.com/in/claudia-tam-6a2b52353/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div><a class="email-address" href="mailto:oilaamt@gmail.com">oilaamt@gmail.com</a></section>
+  </main>
+  <footer class="container footer"><span>© <span id="year">2026</span> Claudia Tam</span><span>Built with curiosity. Backed by evidence.</span><a href="https://github.com/ClaudiaTam" target="_blank" rel="noopener noreferrer">GitHub ↗</a></footer>
+</body>
+</html>
