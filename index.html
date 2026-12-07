@@ -1,80 +1,108 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Claudia Tam's Hong Kong portfolio: software testing, Playwright, and a machine learning prototype for recruitment fraud detection.">
-  <meta name="theme-color" content="#2459dc">
-  <title>Claudia Tam — QA, UAT &amp; Data Portfolio</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Claudia Tam’s Hong Kong portfolio: QA and UAT practice, chatbot testing, and data projects.">
+<meta name="theme-color" content="#101c30">
+<title>Claudia Tam | QA &amp; Data Portfolio</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script src="script.js" defer></script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;600;700;800&display=swap');
+:root{color-scheme:light;--ink:#17243a;--muted:#4b5a70;--paper:#f7f8f5;--line:#d9e0e5;--navy:#101c30;--mint:#b9f0d5;--text:#e3ebf5;--accent:#1c614e;--radius:18px}
+*{box-sizing:border-box}html{scroll-padding-top:84px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 'DM Sans',system-ui,sans-serif}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:Manrope,system-ui,sans-serif;line-height:1.13}a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid #2788b1;outline-offset:4px}button{font:inherit}.wrap{width:min(1120px,calc(100% - 64px));margin-inline:auto}.skip{position:fixed;top:-100px;left:12px;padding:12px;background:#fff;z-index:5}.skip:focus{top:12px}.site-header{position:sticky;top:0;z-index:4;border-bottom:1px solid var(--line);background:var(--paper)}.nav{min-height:66px;display:flex;justify-content:space-between;align-items:center;gap:18px}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;white-space:nowrap}.mark{display:grid;place-items:center;width:34px;height:34px;background:var(--navy);color:var(--mint);border-radius:9px;font-size:14px}.nav-links{display:flex;gap:28px;align-items:center}.nav-links a{font-size:14px;font-weight:700;text-decoration:none}.nav-links a:hover,.project-link:hover{text-decoration:underline;text-underline-offset:4px}.menu-toggle{display:none;border:1px solid var(--line);border-radius:8px;background:transparent;padding:7px 11px;color:var(--ink)}.hero{background:radial-gradient(ellipse at 93% 14%,#274751 0,transparent 54%),var(--navy);color:#fff}.hero-inner{position:relative;isolation:isolate;padding-block:76px 74px}.hero-inner:after{content:"";position:absolute;z-index:-1;inset:25px 0 25px auto;width:33%;background-image:radial-gradient(#a0d9c09c 1px,transparent 1px);background-size:20px 20px;mask-image:linear-gradient(90deg,transparent,#000 75%);opacity:.4;pointer-events:none}.label{font-size:.73rem;font-weight:800;letter-spacing:.11em;color:var(--accent)}.hero .label{color:var(--mint)}h1{margin-top:15px;font-size:clamp(3rem,7vw,5.7rem);letter-spacing:-.075em;line-height:.98}h1 span{display:block;color:var(--mint);font-size:.73em;margin-top:12px}.hero-intro{max-width:520px;margin-top:22px;color:var(--text);font-size:clamp(1rem,2vw,1.17rem)}.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:25px}.button{display:inline-flex;align-items:center;gap:12px;text-decoration:none;padding:10px 17px;border-radius:9px;font-size:14px;font-weight:800;border:1px solid transparent}.primary{background:var(--mint);color:var(--navy)}.secondary{color:#fff;border-color:#8699a7}.button:hover{filter:brightness(.92)}
+.section{padding-block:58px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:22px}.section-head .label{margin-bottom:7px}h2{font-size:clamp(1.9rem,4vw,2.8rem);letter-spacing:-.055em}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.project{background:white;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}.project-media{aspect-ratio:2.15;overflow:hidden;border-bottom:1px solid var(--line);padding:16px 18px 0;background:#e0ede7}.ml .project-media{background:#e7e9f6}.project-media img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0;border:1px solid #b9c9cf;border-bottom:0;border-radius:9px 9px 0 0;background:white}.project-copy{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}.project-copy .label span{margin-right:4px}.project h3{font-size:clamp(1.42rem,2.5vw,1.77rem);letter-spacing:-.04em;margin-top:8px}.description{margin-top:10px;color:var(--muted)}.result{margin-top:16px;font-weight:800}.note{font-size:.85rem;color:var(--muted);margin:5px 0 18px}.project-link{font-weight:800;color:var(--accent);text-decoration:none;margin-top:auto;align-self:start}.project-link span{padding-left:5px}.experience{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}.experience-layout{display:grid;grid-template-columns:.65fr 1.35fr;gap:40px}.roles{display:grid}.role{padding:18px 0;border-bottom:1px solid var(--line)}.role:first-child{padding-top:0}.role:last-child{border-bottom:0;padding-bottom:0}.role-heading{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 14px}.role h3{font-size:1.18rem}.role-date{font-size:.73rem;letter-spacing:.06em;font-weight:800;color:var(--muted)}.org{font-size:.88rem;font-weight:800;color:var(--accent);margin-top:4px}.role-description{font-size:.94rem;color:var(--muted);margin-top:6px}.more{display:grid;grid-template-columns:1fr 1fr;gap:35px}.more h2{font-size:1.55rem;margin-bottom:12px}.more p{color:var(--muted)}.more strong{color:var(--ink)}.more p+p{margin-top:8px}.contact{padding:26px 0;background:var(--navy);color:#fff}.contact .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}.contact h2{font-size:1.65rem}.contact p{margin-top:6px;color:var(--text);font-size:.9rem}.contact .actions{margin:0}footer{font-size:.8rem;color:var(--muted);padding-block:18px}
+@media(max-width:800px){.wrap{width:calc(100% - 40px)}.nav{flex-wrap:wrap;gap:0 12px;padding-block:12px}.menu-toggle:not([hidden]){display:block}.nav-links{width:100%;gap:14px 22px;flex-wrap:wrap;padding-top:12px}.nav-links[data-collapsed="true"]{display:none}.hero-inner{padding-block:54px}.hero-inner:after{width:46%}.section{padding-block:42px}.experience-layout{grid-template-columns:1fr;gap:16px}}
+@media(max-width:600px){.wrap{width:calc(100% - 32px)}.grid,.more{grid-template-columns:1fr}.more{gap:22px}.hero-inner{padding-block:45px}.project-copy{padding:18px}.project-media{padding:12px 14px 0}.section-head{margin-bottom:18px}}
+</style>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <nav class="container nav" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Claudia Tam home"><span class="monogram">ct.</span> Claudia Tam<span class="brand-dot">.</span></a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" hidden>Menu <span aria-hidden="true">☰</span></button>
-      <div class="nav-links" id="nav-links"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#about">About</a><a class="nav-contact" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a></div>
+<a href="#main" class="skip">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="mark" aria-hidden="true">CT</span> Claudia Tam</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" hidden>Menu <span aria-hidden="true">☰</span></button>
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
     </nav>
-  </header>
-  <main id="main">
-    <section class="hero container" id="home" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> QA / UAT · DATA &amp; AI · HONG KONG</p>
-        <h1 id="hero-title">Testing software and <span>making results clear.</span></h1>
-        <p class="intro">I’m Claudia, a Data Science &amp; AI graduate with experience testing AI workflows and building practical data projects.</p>
-        <p class="hero-detail">Explore a storefront QA case study and a job-scam detection prototype.</p>
-        <div class="actions"><a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/ClaudiaTam" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
-      </div>
-      <aside class="hero-visual" aria-label="My testing and analysis workflow">
-        <div class="visual-top"><span class="mini-label">FROM QUESTION TO EVIDENCE</span><span class="visual-dots" aria-hidden="true">● ● ●</span></div>
-        <div class="workflow-step"><span class="step-icon" aria-hidden="true">01</span><div><strong>Define what to check</strong><p>Requirements · Risks · Expected results</p></div><span class="step-check" aria-hidden="true">✓</span></div>
-        <div class="workflow-line" aria-hidden="true"></div>
-        <div class="workflow-step"><span class="step-icon" aria-hidden="true">02</span><div><strong>Test &amp; evaluate</strong><p>Browser checks · Model evaluation</p></div><span class="step-check" aria-hidden="true">✓</span></div>
-        <div class="workflow-line" aria-hidden="true"></div>
-        <div class="workflow-step final-step"><span class="step-icon" aria-hidden="true">03</span><div><strong>Make the next step clear</strong><p>Evidence · Limitations · Next steps</p></div><span aria-hidden="true">↗</span></div>
-        <div class="visual-footer"><span class="status-dot"></span> Reliable inputs. Useful outputs.</div>
-      </aside>
-    </section>
-    <div class="tool-strip"><div class="container"><span class="mini-label">MY CORE TOOLKIT</span><span>SQL / MySQL</span><span>Python</span><span>Power BI</span><span>Excel</span><span>Playwright</span></div></div>
-    <section class="section container" id="projects" aria-labelledby="projects-title">
-      <div class="section-heading"><div><p class="eyebrow">01 / SELECTED WORK</p><h2 id="projects-title">Testing software.<br>Evaluating data.</h2></div><p>Two work samples with test evidence, results and limitations.</p></div>
-      <div class="project-grid">
-        <article class="project-card">
-          <a class="project-image" href="https://github.com/ClaudiaTam/ecommerce-qa-testing#readme" target="_blank" rel="noopener noreferrer" aria-label="View SauceDemo E-commerce QA project"><div class="image-caption"><span>CHECKOUT TEST EVIDENCE</span><span>01 <span aria-hidden="true">↗</span></span></div><img src="https://raw.githubusercontent.com/ClaudiaTam/ecommerce-qa-testing/main/docs/images/02-totals.png" alt="SauceDemo checkout review showing one backpack with a subtotal, tax and order total" loading="lazy" width="1280" height="956"></a>
-          <div class="project-body"><p class="project-category">SOFTWARE TESTING · BROWSER AUTOMATION</p><h3>SauceDemo E-commerce QA</h3><p>A QA case study covering checkout totals, order confirmation and locked-account access on a demo storefront.</p>
-            <div class="metrics"><div><strong>2 / 2</strong><span>Playwright checks passed</span></div><div><strong>15</strong><span>manual test designs</span></div><div><strong>3</strong><span>simulated UAT scenarios</span></div></div>
-            <p class="data-note">AI-assisted practice project. The automated checks ran on desktop Chromium. The 15 manual cases, including the three simulated UAT scenarios, were not run.</p>
-            <div class="tags"><span>Playwright</span><span>JavaScript</span><span>Test design</span></div>
-            <a class="project-link" href="https://github.com/ClaudiaTam/ecommerce-qa-testing#readme" target="_blank" rel="noopener noreferrer">View test cases &amp; run evidence <span aria-hidden="true">↗</span></a>
-          </div>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <p class="label">HONG KONG · PORTFOLIO</p>
+      <h1 id="hero-title">Claudia Tam <span>QA, UAT &amp; Data</span></h1>
+      <p class="hero-intro">Data Science and AI graduate with experience in chatbot testing, software test design and model evaluation.</p>
+      <div class="actions"><a class="button primary" href="#projects">View projects <span aria-hidden="true">↓</span></a><a class="button secondary" href="https://github.com/ClaudiaTam">GitHub <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </section>
+  <section class="section wrap" id="projects" aria-labelledby="projects-title">
+    <div class="section-head"><h2 id="projects-title">Selected projects</h2></div>
+    <div class="grid"><article class="project qa">
+  <div class="project-media"><img src="https://raw.githubusercontent.com/ClaudiaTam/ecommerce-qa-testing/main/docs/images/02-totals.png" alt="SauceDemo checkout review showing one backpack, the subtotal, tax and total" loading="lazy" decoding="async"></div>
+  <div class="project-copy">
+    <p class="label"><span>01 /</span> QA CASE STUDY</p>
+    <h3>SauceDemo E-commerce QA</h3>
+    <p class="description">Tested checkout totals, order confirmation and locked-account access on a demo storefront.</p>
+    <p class="result">2 of 2 Playwright checks passed</p>
+    <p class="note">AI-assisted practice on Chromium. 15 manual cases designed, including 3 simulated UAT scenarios; not run.</p>
+    <a class="project-link" href="https://github.com/ClaudiaTam/ecommerce-qa-testing#readme">View tests and evidence <span aria-hidden="true">↗</span></a>
+  </div>
+</article>
+<article class="project ml">
+  <div class="project-media"><img src="https://raw.githubusercontent.com/ClaudiaTam/scam-detective/main/images/demo_screenshot.png" alt="Scam Detective Gradio prototype displaying model and rule results for a sample job ad" loading="lazy" decoding="async"></div>
+  <div class="project-copy">
+    <p class="label"><span>02 /</span> DATA &amp; MACHINE LEARNING</p>
+    <h3>Scam Detective</h3>
+    <p class="description">Built a prototype that flags suspicious job ads using a text classifier and rules informed by Hong Kong scam reports.</p>
+    <p class="result">81% recall · 66% precision</p>
+    <p class="note">Results on held-out historical ads. Modern Hong Kong performance is not established.</p>
+    <a class="project-link" href="https://github.com/ClaudiaTam/scam-detective#readme">View notebook and results <span aria-hidden="true">↗</span></a>
+  </div>
+</article></div>
+  </section>
+  <section class="section experience" id="experience" aria-labelledby="experience-title">
+    <div class="wrap experience-layout">
+      <h2 id="experience-title">Experience</h2>
+      <div class="roles">
+        <article class="role">
+          <div class="role-heading"><h3>Freelance Software Tester</h3><p class="role-date">JAN 2026 — PRESENT</p></div>
+          <p class="org">uTest · Academy and practice testing</p>
+          <p class="role-description">Completed a uTest Academy practice cycle. Ran functional and exploratory checks, then documented reproduction steps, expected and actual results, and supporting evidence.</p>
         </article>
-        <article class="project-card">
-          <a class="project-image b2b-image" href="https://github.com/ClaudiaTam/scam-detective#readme" target="_blank" rel="noopener noreferrer" aria-label="View Scam Detective project"><div class="image-caption"><span>GRADIO PROTOTYPE</span><span>02 <span aria-hidden="true">↗</span></span></div><img src="https://raw.githubusercontent.com/ClaudiaTam/scam-detective/main/images/demo_screenshot.png" alt="Scam Detective prototype showing a sample job ad, model score and rule results" loading="lazy" width="2880" height="1600"></a>
-          <div class="project-body"><p class="project-category">DATA SCIENCE · RECRUITMENT FRAUD</p><h3>Scam Detective</h3><p>A research prototype combining a text classifier with rules informed by Hong Kong job-scam reports.</p>
-            <div class="metrics"><div><strong>81%</strong><span>historical test recall</span></div><div><strong>66%</strong><span>historical test precision</span></div><div><strong>58</strong><span>historical false positives</span></div></div>
-            <p class="data-note">Metrics are from held-out historical job ads. Performance on modern Hong Kong job ads has not been established.</p>
-            <div class="tags"><span>Python</span><span>scikit-learn</span><span>Gradio</span><span>Rule-based detection</span></div>
-            <a class="project-link" href="https://github.com/ClaudiaTam/scam-detective#readme" target="_blank" rel="noopener noreferrer">View notebook &amp; evaluation <span aria-hidden="true">↗</span></a>
-          </div>
+        <article class="role">
+          <div class="role-heading"><h3>AI Project Coordinator Intern</h3><p class="role-date">MAY 2025 — JUL 2025</p></div>
+          <p class="org">Jiayin Group Inc. · Shanghai</p>
+          <p class="role-description">Gathered requirements with HR and marketing teams, tested an internal Dify chatbot against company policies, and retested responses after knowledge-base updates.</p>
+        </article>
+        <article class="role">
+          <div class="role-heading"><h3>Product Promoter</h3><p class="role-date">NOV 2025 — JUL 2026</p></div>
+          <p class="org">Agency assignments · Hong Kong</p>
+          <p class="role-description">Helped customers use financial and AI apps, checked onboarding details and followed up on enquiries.</p>
         </article>
       </div>
+    </div>
+  </section>
+  <div class="wrap section more">
+    <section id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <p><strong>QA:</strong> Functional and exploratory testing, test case design, defect reporting, retesting</p>
+      <p><strong>Tools:</strong> Playwright (project exposure), Dify, SQL, Python, Git</p>
     </section>
-    <section class="experience-section" id="experience" aria-labelledby="experience-title"><div class="section container experience-layout">
-      <div><p class="eyebrow">02 / EXPERIENCE</p><h2 id="experience-title">Understanding people.<br>Improving processes.</h2><p class="section-description">Customer-facing experience and AI project coordination inform how I approach business problems.</p></div>
-      <div class="timeline">
-        <article class="experience-item"><p class="date">NOV 2025 — JUL 2026 <span>Hong Kong</span></p><h3>Product Promoter</h3><p class="employer">Financial &amp; AI Applications · Multiple Staffing Agencies</p><ul><li>Supported financial-app onboarding and account opening, including document and customer-data checks.</li><li>Explained app features and registration; coordinated enquiries, follow-up and case updates.</li></ul></article>
-        <article class="experience-item"><p class="date">JUN 2025 — JUL 2025 <span>Shanghai</span></p><h3>AI Project Coordinator Intern</h3><p class="employer">Jiayin Group Inc.</p><ul><li>Gathered requirements with HR, Marketing and other teams to improve AI workflows.</li><li>Tested Dify chatbot and content-generation workflows through UAT and RAG knowledge-base updates.</li></ul></article>
-      </div>
-    </div></section>
-    <section class="section container" id="skills" aria-labelledby="skills-title"><div class="section-heading"><div><p class="eyebrow">03 / SKILLS</p><h2 id="skills-title">The tools behind the work.</h2></div><p>A practical toolkit across data and business.</p></div>
-      <div class="skills-grid"><article><span class="skill-number">01</span><h3>Data &amp; automation</h3><p>SQL · MySQL · Python<br>ETL pipelines · REST APIs<br>Relational data modelling</p></article><article><span class="skill-number">02</span><h3>Analysis &amp; reporting</h3><p>Power BI · DAX · Excel<br>KPI development · Funnel analysis<br>Data-quality validation</p></article><article><span class="skill-number">03</span><h3>Business &amp; AI workflows</h3><p>Requirements gathering · UAT<br>Stakeholder communication<br>Dify · RAG knowledge bases</p></article></div>
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">Education</h2>
+      <p><strong>BSc Data Science and Artificial Intelligence</strong><br>Hong Kong Metropolitan University · 2021–2025</p>
+      <p>Cantonese · Mandarin · English</p>
     </section>
-    <section class="section container about-layout" id="about" aria-labelledby="about-title"><div><p class="eyebrow">04 / ABOUT ME</p><h2 id="about-title">Curious about how things work.<br>Focused on what the evidence shows.</h2></div><div><p class="about-copy">I’m Claudia Tam (Tam, Oi Laam), a Data Science and Artificial Intelligence graduate from Hong Kong Metropolitan University. I’m interested in how testing and data analysis can help teams understand what needs attention and why.</p><p>My portfolio brings together test design, automated browser checks and model evaluation, alongside experience supporting customers and collaborating on AI workflows.</p><div class="about-facts"><div><span class="mini-label">EDUCATION</span><strong>BSc Data Science &amp; Artificial Intelligence</strong><span>Hong Kong Metropolitan University · 2021–2025</span></div><div><span class="mini-label">LANGUAGES</span><strong>Cantonese · Mandarin · English</strong><span>Native · Native · Proficient</span></div></div></div></section>
-    <section class="container contact-section" id="contact" aria-labelledby="contact-title"><div><p class="eyebrow">LET’S CONNECT</p><h2 id="contact-title">Hiring for QA or data?</h2><p>I’m interested in junior QA, UAT and data opportunities in Hong Kong.</p></div><div class="contact-actions"><a class="button primary" href="mailto:oilaamt@gmail.com">Email me <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://www.linkedin.com/in/claudia-tam-6a2b52353/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div><a class="email-address" href="mailto:oilaamt@gmail.com">oilaamt@gmail.com</a></section>
-  </main>
-  <footer class="container footer"><span>© <span id="year">2026</span> Claudia Tam</span><span>Built with curiosity. Backed by evidence.</span><a href="https://github.com/ClaudiaTam" target="_blank" rel="noopener noreferrer">GitHub ↗</a></footer>
+  </div>
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div><h2 id="contact-title">Let’s connect</h2><p>Open to junior QA, UAT and data roles in Hong Kong.</p></div>
+      <div class="actions"><a class="button primary" href="mailto:oilaamt@gmail.com">Email me</a><a class="button secondary" href="https://www.linkedin.com/in/claudia-tam-6a2b52353/">LinkedIn <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </section>
+</main>
+<footer class="wrap">© <span id="year">2026</span> Claudia Tam</footer>
 </body>
 </html>
